@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Marketplace - Profil Pengguna</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background: #fff;
+      border-bottom: 2px solid #000;
+      padding: 10px 20px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+    }
+
+    .logo-box {
+      width: 40px;
+      height: 40px;
+      border: 2px solid #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #000;
+      border-radius: 50%;
+    }
+
+    .search-bar {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .search-bar input {
+      width: 60%;
+      padding: 8px;
+      border: 2px solid #000;
+    }
+
+    /* LAYOUT */
+    .container {
+      display: flex;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+      width: 220px;
+      background: #fff;
+      border: 2px solid #000;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar li {
+      padding: 12px;
+      border-bottom: 1px solid #000;
+      cursor: pointer;
+    }
+
+    .sidebar li.active {
+      background: #cfe2ff;
+      font-weight: bold;
+    }
+
+    /* CONTENT */
+    .content {
+      flex: 1;
+      background: #fff;
+      border: 2px solid #000;
+      padding: 20px;
+    }
+
+    .profile-header {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .photo {
+      width: 120px;
+      height: 120px;
+      border: 2px solid #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+    }
+
+    .photo button {
+      margin-top: 10px;
+      padding: 5px 10px;
+    }
+
+    .profile-info {
+      flex: 1;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section h3 {
+      margin-bottom: 10px;
+      border-bottom: 1px solid #000;
+      padding-bottom: 5px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+
+    .btn {
+      padding: 5px 10px;
+      border: 2px solid #000;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #fff;
+      border-top: 2px solid #000;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div class="logo">
+      <div class="logo-box">SORA</div>
+      <span>MARKETPLACE</span>
+    </div>
+    <div class="icons">
+      <div class="icon"></div>
+      <div class="icon"></div>
+      <div class="icon"></div>
+      <span>User</span>
+    </div>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" placeholder="Cari produk" />
+  </div>
+</header>
+
+<div class="container">
+  <aside class="sidebar">
+    <ul>
+      <li class="active">Profil</li>
+      <li>Keuangan</li>
+      <li>Pesanan</li>
+      <li>Chat</li>
+      <li>Pengaturan</li>
+      <li>Logout</li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h2>Profil Pengguna</h2>
+
+    <div class="profile-header">
+      <div>
+        <div class="photo">👤</div>
+        <button class="btn">Ubah Foto</button>
+      </div>
+
+      <div class="profile-info">
+        <div class="row">
+          <strong>Muhammad Zulkifli Anshori</strong>
+          <button class="btn">Ubah Biodata</button>
+        </div>
+        <p>Kiram, 9 Februari 2005</p>
+        <p>Laki-Laki</p>
+        <p>12 Desember 2025</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="row">
+        <h3>Info Kontak</h3>
+        <button class="btn">Ubah Kontak</button>
+      </div>
+      <p>Email : muhammadzulkiflianshori@gmail.com</p>
+      <p>No Hp : 0821-xxxx-xxxx</p>
+    </div>
+
+    <div class="section">
+      <h3>Info Alamat</h3>
+      <p>Kiram</p>
+    </div>
+
+    <div class="section">
+      <h3>Registrasi Verifikasi Penjual</h3>
+      <button class="btn">Registrasi Disini</button>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <ul>
+    <li>About</li>
+    <li>Cara Kerja</li>
+    <li>Contact Us</li>
+    <li>Blog</li>
+    <li>Menjadi Seller</li>
+    <li>FAQ</li>
+  </ul>
+  <ul>
+    <li>Facebook</li>
+    <li>Twitter</li>
+    <li>Instagram</li>
+  </ul>
+</footer>
+
+</body>
+</html>
